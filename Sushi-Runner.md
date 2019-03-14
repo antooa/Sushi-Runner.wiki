@@ -7,11 +7,11 @@ Subsystems
 
 Moderator Management 
 
-|  №  	|    Use Case 	| Role  	| Description 	| Action Method                     	|
-|:---:	|------------:	|-------	|-------------	|-----------------------------------	|
-| MM1 	|    Add meal 	| Moderator 	|             	| Add(AddMealViewModel model)       	|
-| MM2 	|   Edit meal 	| Moderator	|             	| Edit(EditMealViewModel model)     	|
-| MM3 	| Delete meal 	| Moderator	|             	| Delete(DeleteMealViewModel model) 	|
+|  №  	|      Use Case 	| Role      	| Description 	| Action Method                             	|
+|:---:	|--------------:	|-----------	|-------------	|-------------------------------------------	|
+| MM1 	|  Review order 	| Moderator 	|             	| ReviewOrder(ReviewOrderViewModel model)   	|
+| MM2 	|  Change order 	| Moderator 	|             	| ChangeOrder(ChangeOrderViewModel model)   	|
+| MM3 	| Confirm order 	| Moderator 	|             	| ConfirmOrder(ConfirmOrderViewModel model) 	|
 
 Chef Managment
 
