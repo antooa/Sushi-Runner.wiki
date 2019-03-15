@@ -23,11 +23,10 @@ Chef Managment
 | OM4 	| Change meal availability 	| Chef 	|             	| ChangeMealAVL(ChangeMealAVLViewModel model)       	|
 | OM5 	|       Finish order       	| Chef 	|             	| FinishOrder(FinishOrderViewModel model)           	|
 
-Customer Managment
+Customer Management
 
-|  №  	|          Use Case 	| Role     	| Description 	| Action Method                                 	|
-|:---:	|------------------:	|----------	|-------------	|-----------------------------------------------	|
-| CM1 	|    Search meal    	| Customer 	|             	| SearchMeal(SearchMealViewModel model)         	|
-| CM2 	| Add meal to order 	| Customer 	|             	| AddMealToOrder(AddMealToOrderViewModel model) 	|
-| CM3 	|    Place order    	| Customer 	|             	| PlaceOrder(PlaceOrderViewModel model)         	
-    
+|№      | Use Case              | Role          | Action Method |
+|:-----:|:----------------------|:--------------|:-------------------------------------------|
+| CM1 	|    Search meal    	| Customer 	| SearchMeal(SearchMealViewModel model)
+| CM2 	| Add meal to order 	| Customer 	| AddMealToOrder(AddMealToOrderViewModel model)
+| CM3 	|    Place order    	| Customer 	| PlaceOrder(PlaceOrderViewModel model)   
