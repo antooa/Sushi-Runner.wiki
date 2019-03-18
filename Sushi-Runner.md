@@ -1,4 +1,6 @@
-This is an application for sushi delivery services. Sushi Runner provides a solid tool purposed to accelerate the ordering process for client. In addition to the comfortable interface, the application has instruments for tracking employees and management of the entire system.
+Application for sushi delivery services accelerating the ordering process. In addition to the comfortable interface, the application provides solid tools for tracking employees and management of the entire system.
+
+
 
 --------------------------------
 
