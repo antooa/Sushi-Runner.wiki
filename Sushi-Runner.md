@@ -1,6 +1,6 @@
-Application for sushi delivery services accelerating the ordering process. In addition to the comfortable interface, the application provides solid tools for tracking employees and management of the entire system.
-
-
+Application for sushi delivery services accelerating the ordering process.
+It provides tools for tracking customer orders and quickly responding to them.
+The system allows to manage available meals, track the status of the order.
 
 --------------------------------
 
