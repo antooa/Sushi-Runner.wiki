@@ -34,29 +34,29 @@ Application for sushi delivery services accelerating the ordering process. Syste
 |CM3|Place order      |Customer|    Confirms the list of meals in order and places it       |PlaceOrder(PlaceOrderViewModel model)        |
 
 
-### Use case diagrams
+### 1. Use case diagrams
 
-#### General use case diagram
+#### 1.1. General use case diagram
 
 ![](https://raw.githubusercontent.com/antooa/Sushi-Runner/dev/Diagrams/GeneralUseCaseDiagram.png)
 
-#### Customer use case diagram
+#### 1.2. Customer use case diagram
 
 ![](https://raw.githubusercontent.com/antooa/Sushi-Runner/dev/Diagrams/CustomerUseCaseDiagram.png)
 
-#### Chef use case diagram
+#### 1.3. Chef use case diagram
 
 ![](https://raw.githubusercontent.com/antooa/Sushi-Runner/dev/Diagrams/KitchenUseCaseDiagram.png)
 
 
-#### Moderator use case diagram
+#### 1.4. Moderator use case diagram
 
 ![](https://raw.githubusercontent.com/antooa/Sushi-Runner/dev/Diagrams/ModeratorUseCaseDiagram.png)
 
-#### Sequence diagram
+#### 2. Sequence diagram
 
 ![](https://raw.githubusercontent.com/antooa/Sushi-Runner/dev/Diagrams/SequenceDiagram.png)
 
-#### Class diagram
+#### 3. Class diagram
 
 ![](https://raw.githubusercontent.com/antooa/Sushi-Runner/dev/Diagrams/DomainModel.png)
