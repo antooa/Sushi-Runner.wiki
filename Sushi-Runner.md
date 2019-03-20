@@ -9,29 +9,29 @@ Application for sushi delivery services accelerating the ordering process. Syste
 
 |№  |Use Case        |Role     |Description|Action Method                            |
 |:-:|:---------------|:-------:|-----------|:----------------------------------------|
-|MM1|Review order    |Moderator|           |ReviewOrder(ReviewOrderViewModel model)  |
-|MM2|Change order    |Moderator|           |ChangeOrder(ChangeOrderViewModel model)  |
-|MM3|Confirm order   |Moderator|           |ConfirmOrder(ConfirmOrderViewModel model)|
+|MM1|Review order    |Moderator|    Reviews order details       |ReviewOrder(ReviewOrderViewModel model)  |
+|MM2|Change order    |Moderator|     Edits order details      |ChangeOrder(ChangeOrderViewModel model)  |
+|MM3|Confirm order   |Moderator|     Comfirms that all order details are correct and valid and is applicable for processing      |ConfirmOrder(ConfirmOrderViewModel model)|
 
 
 #### Chef Managment
 
 |№  |Use Case                |Role|Description|Action Method                                    |
 |:-:|:-----------------------|:--:|-----------|:------------------------------------------------|
-|OM1|View order details      |Chef|           |ViewOrderDetails(ViewOrderDetailsViewModel model)|
-|OM2|Accept order            |Chef|           |AcceptOrder(AcceptOrderViewModel model)          |
-|OM3|Reject order            |Chef|           |RejectOrder(RejectOrderViewModel model)          |
-|OM4|Change meal availability|Chef|           |ChangeMealAVL(ChangeMealAVLViewModel model)      |
-|OM5|Finish order            |Chef|           |FinishOrder(FinishOrderViewModel model)          |
+|OM1|View order details      |Chef|    Sees and checks order details to get the list of meals       |ViewOrderDetails(ViewOrderDetailsViewModel model)|
+|OM2|Accept order            |Chef|     Accepts order and starts processing it      |AcceptOrder(AcceptOrderViewModel model)          |
+|OM3|Reject order            |Chef|     Rejects order for a valid reason      |RejectOrder(RejectOrderViewModel model)          |
+|OM4|Change meal availability|Chef|     Change meal availability depending on the fact whether it is pesent and available      |ChangeMealAVL(ChangeMealAVLViewModel model)      |
+|OM5|Finish order            |Chef|     Finishes order and notifies manager about it      |FinishOrder(FinishOrderViewModel model)          |
 
 
 #### Customer Management
 
 |№  |Use Case         |Role    |Description|Action Method                                |
 |:-:|:----------------|:------:|:----------|:--------------------------------------------|
-|CM1|Search meal      |Customer|           |SearchMeal(SearchMealViewModel model)        |
-|CM2|Add meal to order|Customer|           |AddMealToOrder(AddMealToOrderViewModel model)|
-|CM3|Place order      |Customer|           |PlaceOrder(PlaceOrderViewModel model)        |
+|CM1|Search meal      |Customer|     Searches if the specific meal is present and available      |SearchMeal(SearchMealViewModel model)        |
+|CM2|Add meal to order|Customer|      Adds meal to order     |AddMealToOrder(AddMealToOrderViewModel model)|
+|CM3|Place order      |Customer|    Confirms the list of meals in order and places it       |PlaceOrder(PlaceOrderViewModel model)        |
 
 
 ### Use case diagrams
